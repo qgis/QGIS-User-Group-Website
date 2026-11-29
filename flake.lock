@@ -2,11 +2,11 @@
   "nodes": {
     "nixpkgs-26-05": {
       "locked": {
-        "lastModified": 1780453794,
-        "narHash": "sha256-bXMRa9VTsHSPXL4Cw8R6JJLQeY3Y/IP4+YJCYVmQ7FY=",
+        "lastModified": 1795258312,
+        "narHash": "sha256-IEuDsf80ubivfpidbRsIm30HVo7PZIdZt1stRsbaY4Y=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "6b316287bae2ee04c9b93c8c858d930fd07d7338",
+        "rev": "94c3211b0ee8ba969a3f12eb4aff8ba0f72971dd",
         "type": "github"
       },
       "original": {
@@ -18,11 +18,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1790323409,
-        "narHash": "sha256-VVTPf+Hyd5ebpjBMHmrLMSBIeW6ls48Bqtosj7CNKLA=",
+        "lastModified": 1795234589,
+        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "e94cb152ed51bd6e24eb4a41f1460252beb52cd2",
+        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
         "type": "github"
       },
       "original": {
@@ -38,11 +38,11 @@
         "nixpkgs-unstable": "nixpkgs-unstable"
       },
       "locked": {
-        "lastModified": 1790472660,
-        "narHash": "sha256-DvTthD9dERakb4f9aQdfZMuus7r24j9dF6Kuws4Z5cQ=",
+        "lastModified": 1795309696,
+        "narHash": "sha256-wPuU4Htg8lJboWOcdLus3q34Ia/rNG0pGUFEF1IZmWQ=",
         "owner": "QGIS",
         "repo": "qgis-nixpkgs-version",
-        "rev": "a990c1603e335c29a7c8fb0d4932ba22c7a62f00",
+        "rev": "236375af26ece2053ac8fddd907d5f62ff29bb61",
         "type": "github"
       },
       "original": {
